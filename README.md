@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Seungwoo Lim — Indie Builder 👋
 
-<!--
-**pooh0787-ship-it/pooh0787-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design, build, and operate practical AI workspaces and web applications in production.
 
-Here are some ideas to get you started:
+#### Live Products
+- **[DeskPing](https://deskpingapp.com/)** — Multi-AI orchestration & desktop automation workspace connecting 6 AI agents in one unified web office (3,000+ users).
+- **[SerenGrove](https://serengrove.com/)** — Interactive 3D WebGL (Three.js) digital memorial forest and virtual rest sanctuary.
+- **[StickyFlow](https://stickyflow-app.vercel.app/)** — Visual sticky-note task board with multi-calendar sync (Google Calendar & iCal feeds).
+- **[ClipNest](https://clipnest.xo.je/)** — Fast personal vault and public library for saving, tagging, and sharing AI prompts, links, and notes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Links
+- X: [@pickledesktop](https://x.com/pickledesktop)
+- Website: [deskpingapp.com](https://deskpingapp.com/)
